@@ -28,13 +28,12 @@
 ### 👨‍💻 About Me
 
 I build web and mobile apps, APIs, and automation tools.
-
-- 🔧 **Embedded systems** — STM32, embedded Linux, FreeRTOS, and Zephyr.
-- 🛰️ **Space technology** — Flight software, instrumentation, telemetry, and telecommand.
-- 📡 **Satellite communications** — RF systems, antennas, ground stations, and DSP.
-- 🌍 **Earth observation** — GIS, radar and optical remote sensing, and InSAR.
+- 🔧 **Embedded systems** — Arm Cortex-M, STM32, Embedded Linux, FreeRTOS, and Zephyr.
+- 🛰️ **Space technology** — Flight software, onboard computing, and ground segment software.
+- 📡 **Satellite communications** — RF systems, VSAT, antenna systems, and DSP.
+- 🌍 **Earth observation** — GIS, optical remote sensing, SAR, and InSAR.
 - 💻 **Full-stack development** — React, Next.js, React Native, Node.js, and FastAPI.
-- 🧠 **AI & data** — LLM applications, machine learning, and data visualization.
+- 🧠 **AI & data** — LLM applications, machine learning, computer vision, and data visualization.
 
 ---
 
